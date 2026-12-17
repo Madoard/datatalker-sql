@@ -14,8 +14,8 @@
     <img src="https://img.shields.io/badge/Streamlit-FFD1DC?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
     <img src="https://img.shields.io/badge/Gemini%20API-E6E6FA?style=for-the-badge&logo=google&logoColor=555555" alt="Gemini API" />
   </p>
-  <p>
-    <a href="target="_blank](https://datatalker-sql-ckzyyxm6fgrybubkwxh3my.streamlit.app/)"><b>✦ Acesse o app online aqui ✦</b></a>
+<p>
+    <a href="https://datatalker-sql-ckzyyxm6fgrybubkwxh3my.streamlit.app/" target="_blank"><b>✦ Acesse o app online aqui ✦</b></a>
   </p>
 </div>
 
