@@ -24,6 +24,7 @@
 </div>
 
 <br/>
+
 ### ✦ Resumo
 
 Converte perguntas feitas em português para consultas SQLite usando a API do Google Gemini (`google-genai`), valida o comando gerado para permitir apenas leituras seguras (`SELECT`), executa a consulta no banco `vendas_ecommerce.db` e exibe o SQL junto com o resultado em tabela via terminal ou interface web em Streamlit.
